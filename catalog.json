@@ -1,0 +1,65 @@
+[
+  {
+    "id": "bordeaux-mini-dress",
+    "name": "Bordeaux mini dress",
+    "cat": "Evening",
+    "img": "photos/8.jpg",
+    "post": "https://www.instagram.com/icon.tripoli/reel/Dg63P9uoXC5/"
+  },
+  {
+    "id": "ivory-collar-dress",
+    "name": "Ivory collar dress",
+    "cat": "Evening",
+    "img": "photos/3.jpg",
+    "post": "https://www.instagram.com/icon.tripoli/reel/DhDsDteIKqF/"
+  },
+  {
+    "id": "slate-coat-ensemble",
+    "name": "Slate coat ensemble",
+    "cat": "Daywear",
+    "img": "photos/9.jpg",
+    "post": "https://www.instagram.com/icon.tripoli/reel/Dg5YuSeoYVW/"
+  },
+  {
+    "id": "crimson-square-neck-mini",
+    "name": "Crimson square-neck mini",
+    "cat": "Evening",
+    "img": "photos/0.jpg",
+    "post": "https://www.instagram.com/icon.tripoli/reel/DhJDDH9RgyZ/"
+  },
+  {
+    "id": "midnight-floral-jacket",
+    "name": "Midnight floral jacket",
+    "cat": "Daywear",
+    "img": "photos/5.jpg",
+    "post": "https://www.instagram.com/icon.tripoli/reel/Dg_9Ys8I3ir/"
+  },
+  {
+    "id": "button-front-ruby-dress",
+    "name": "Button-front ruby dress",
+    "cat": "Evening",
+    "img": "photos/6.jpg",
+    "post": "https://www.instagram.com/icon.tripoli/reel/Dg-nMVUoXLa/"
+  },
+  {
+    "id": "espresso-knit-set",
+    "name": "Espresso knit set",
+    "cat": "Daywear",
+    "img": "photos/10.jpg",
+    "post": "https://www.instagram.com/icon.tripoli/reel/Dg4cDw8I_Vj/"
+  },
+  {
+    "id": "charcoal-city-layers",
+    "name": "Charcoal city layers",
+    "cat": "Daywear",
+    "img": "photos/11.jpg",
+    "post": "https://www.instagram.com/icon.tripoli/reel/Dg28PR1IMpg/"
+  },
+  {
+    "id": "belted-velvet-mini",
+    "name": "Belted velvet mini",
+    "cat": "Evening",
+    "img": "photos/4.jpg",
+    "post": "https://www.instagram.com/icon.tripoli/reel/DhBOJq0IHan/"
+  }
+]
